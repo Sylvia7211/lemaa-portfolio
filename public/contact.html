@@ -119,8 +119,8 @@
             >
               <!-- Hidden subject field for Formspree -->
               <input type="hidden" name="_subject" value="New message from portfolio contact form">
-              <!-- Redirect after successful submission -->
-              <input type="hidden" name="_next" value="contact.html?sent=true">
+              <!-- Redirect after successful submission — Formspree requires an absolute URL -->
+              <input type="hidden" name="_next" value="http://localhost/lemaa-porfolio/public/contact.html?sent=true">
 
               <!-- Success banner (shown via JS when ?sent=true) -->
               <div class="form-success-banner" id="form-success-banner" role="alert" aria-live="polite">
