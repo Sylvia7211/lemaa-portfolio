@@ -16,6 +16,10 @@
   --muted: #64748b;
   --radius: 16px;
   --shadow: 0 8px 24px rgba(14,165,233,.12);
+  --success-50: #dcfce7;
+  --success-200: #86efac;
+  --success-500: #16a34a;
+  --success-700: #166534;
   --font-heading: 'Plus Jakarta Sans', sans-serif;
   --font-body: 'Inter', sans-serif;
 }
@@ -1642,9 +1646,9 @@ textarea.form-control {
   display: none;
   align-items: center;
   gap: 0.75rem;
-  background: #dcfce7;
-  border: 1px solid #86efac;
-  color: #166534;
+  background: var(--success-50);
+  border: 1px solid var(--success-200);
+  color: var(--success-700);
   border-radius: var(--radius);
   padding: 1rem 1.25rem;
   font-weight: 600;
@@ -1659,6 +1663,6 @@ textarea.form-control {
   width: 20px;
   height: 20px;
   flex-shrink: 0;
-  color: #16a34a;
+  color: var(--success-500);
 }
 
