@@ -1,39 +1,47 @@
-<header>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header" role="banner">
   <div class="container">
-    <div class="header-inner">
-      <div class="logo-area">
-        <div class="logo-mark">LS</div>
-        <div>
-          <div class="logo-wordmark">Lemayian Shadrach</div>
-          <div class="logo-caption">Medicine · Pharmacy · Innovation</div>
-        </div>
-      </div>
-
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="education.html">Education</a></li>
-          <li><a href="certifications.html">Certifications</a></li>
-          <li><a href="leadership.html">Leadership</a></li>
-          <li><a href="contact.html">Contact</a></li>
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__logo" aria-label="Lemayian Shadrach — Home">
+        <span class="logo-mark" aria-hidden="true">LS</span>
+        <span class="site-header__wordmark">
+          <span class="site-header__name">Lemayian Shadrach</span>
+          <span class="site-header__caption">Medicine · Pharmacy · Innovation</span>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="site-nav" role="list">
+          <li><a href="index.html" data-page-link="home">Home</a></li>
+          <li><a href="about.html" data-page-link="about">About</a></li>
+          <li><a href="education.html" data-page-link="education">Education</a></li>
+          <li><a href="certifications.html" data-page-link="certifications">Certifications</a></li>
+          <li><a href="leadership.html" data-page-link="leadership">Leadership</a></li>
+          <li><a href="contact.html" data-page-link="contact">Contact</a></li>
         </ul>
       </nav>
-
-      <button class="hamburger" aria-label="Toggle menu" aria-controls="mobile-nav" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button
+        class="hamburger"
+        aria-label="Open navigation menu"
+        aria-controls="nav-panel"
+        aria-expanded="false"
+        type="button"
+      >
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
       </button>
-
-      <div id="mobile-nav" class="mobile-nav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="education.html">Education</a>
-        <a href="certifications.html">Certifications</a>
-        <a href="leadership.html">Leadership</a>
-        <a href="contact.html">Contact</a>
-      </div>
     </div>
   </div>
+  <nav class="nav-panel" id="nav-panel" aria-label="Mobile navigation">
+    <div class="container">
+      <ul role="list">
+        <li><a href="index.html" data-page-link="home">Home</a></li>
+        <li><a href="about.html" data-page-link="about">About</a></li>
+        <li><a href="education.html" data-page-link="education">Education</a></li>
+        <li><a href="certifications.html" data-page-link="certifications">Certifications</a></li>
+        <li><a href="leadership.html" data-page-link="leadership">Leadership</a></li>
+        <li><a href="contact.html" data-page-link="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 </header>

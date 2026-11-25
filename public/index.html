@@ -3,197 +3,300 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lemayian Shadrach - Professional Portfolio</title>
+  <meta name="description" content="Lemayian Shadrach — Medical and pharmaceutical student, health innovator, community advocate, and writer based in Narok County, Kenya.">
+  <title>Lemayian Shadrach | Home</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="preload" as="image" href="../assets/images/slide1.jpg">
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/slideshow.js" defer></script>
 </head>
+
 <body data-page="home">
-  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
   <div id="site-header"></div>
 
-  <main id="main">
-    <!-- Hero Section with Background Slideshow -->
-    <section class="hero">
-      <!-- Background Slideshow -->
-      <div class="hero-bg-slideshow">
-        <div class="bg-slide fade" style="background-image: url('../assets/images/slide1.jpg'); background-size: cover; background-position: center;"></div>
-        <div class="bg-slide fade" style="background-image: url('../assets/images/slide2.jpg'); background-size: cover; background-position: center;"></div>
-        <div class="bg-slide fade" style="background-image: url('../assets/images/slide3.jpg'); background-size: cover; background-position: center;"></div>
-        <div class="bg-slide fade" style="background-image: url('../assets/images/slide4.jpg'); background-size: cover; background-position: center;"></div>
+  <main id="main-content">
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <!-- Background slideshow -->
+      <div class="hero-bg-slideshow" aria-hidden="true">
+        <div class="bg-slide" style="background-image: url('../assets/images/slide1.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('../assets/images/slide2.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('../assets/images/slide3.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('../assets/images/slide4.jpg');"></div>
       </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
 
-      <!-- Dark overlay -->
-      <div class="hero-overlay"></div>
+      <!-- Decorative blurred circles -->
+      <span class="hero__blob hero__blob--1" aria-hidden="true"></span>
+      <span class="hero__blob hero__blob--2" aria-hidden="true"></span>
 
-      <!-- Content -->
-      <div class="container">
-        <div class="hero-inner">
-          <div class="hero-content">
-            <p class="eyebrow">Medicine · Pharmacy · Health Innovation · Research</p>
-            <h1>Lemayian Shadrach</h1>
-            <p class="hero-identity">Medical & Pharmaceutical Student | Health Innovator | Community Advocate | Writer</p>
-            <p class="hero-lead">Lemayian Shadrach is a Kenyan medical and pharmaceutical student, health innovator, community advocate and writer whose journey is driven by a clear purpose: to contribute to saving lives and advancing healthcare.</p>
-            <div class="hero-buttons">
-              <a href="education.html" class="btn btn--light">Explore the journey</a>
-              <a href="#site-footer" class="btn btn--outline">Contact</a>
-            </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow">Medicine · Pharmacy · Health Innovation · Research</p>
+          <h1 id="hero-heading" class="hero__name">Lemayian Shadrach</h1>
+          <p class="hero__identity">Medical &amp; Pharmaceutical Student | Health Innovator | Community Advocate | Writer</p>
+          <p class="hero__lead">
+            Lemayian Shadrach is a Kenyan medical and pharmaceutical student,
+            health innovator, community advocate and writer, driven by a
+            commitment to contributing to saving lives and advancing healthcare.
+          </p>
+          <div class="hero__actions">
+            <a href="education.html" class="btn btn--light">Explore the journey</a>
+            <a href="contact.html" class="btn btn--outline hero__btn--outline">Contact</a>
           </div>
-          <div class="hero-portrait">
-            <div class="profile-circle">
-              <img src="../assets/images/profile.jpg" alt="Lemayian Shadrach - Professional Portrait">
-            </div>
+        </div>
+
+        <div class="hero__portrait" aria-hidden="true">
+          <div class="hero__portrait-frame">
+            <!-- Try profile.jpg; if absent the CSS fallback (initials circle) shows -->
+            <img
+              src="../assets/images/profile.jpg"
+              alt="Portrait of Lemayian Shadrach"
+              class="hero__portrait-img"
+              onerror="this.style.display='none';this.nextElementSibling.removeAttribute('hidden');"
+            >
+            <div class="hero__portrait-initials" hidden aria-hidden="true">LS</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Quote Band -->
-    <section class="section section--tint">
-      <div class="container" style="text-align: center;">
-        <p class="quote">When the time is right, I, the LORD, will make it happen.</p>
-        <p class="quote-ref">Isaiah 60:22</p>
+    <!-- ===================== 2. QUOTE BAND ===================== -->
+    <section class="section section--tint" aria-label="Guiding scripture">
+      <div class="container quote-band">
+        <blockquote class="quote quote--centered">
+          &ldquo;When the time is right, I, the LORD, will make it happen.&rdquo;
+          <cite>Isaiah 60:22</cite>
+        </blockquote>
       </div>
     </section>
 
-    <!-- At a Glance -->
-    <section class="section">
+    <!-- ===================== 3. AT A GLANCE ===================== -->
+    <section class="section" aria-labelledby="glance-heading">
       <div class="container">
-        <h2 style="text-align: center; margin-bottom: 3rem;">At a Glance</h2>
+        <div class="section-heading">
+          <p class="section-number">AT A GLANCE</p>
+          <h2 id="glance-heading">Quick Highlights</h2>
+        </div>
+
         <div class="grid grid--4">
-          <div class="card glance-card">
-            <div class="glance-card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--brand-700);">
-                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-              </svg>
-            </div>
-            <h4 class="card__title">MBChB</h4>
-            <p class="card__meta">University of Nairobi</p>
-          </div>
 
-          <div class="card glance-card">
-            <div class="glance-card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--brand-700);">
-                <path d="M12 2v20M2 12h20M6 8c0-1.1.9-2 2-2h8c1.1 0 2 .9 2 2v2H6V8z"></path>
-                <circle cx="12" cy="16" r="2"></circle>
+          <article class="card glance-card">
+            <div class="glance-card__icon" aria-hidden="true">
+              <!-- Graduation cap -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5"/>
               </svg>
             </div>
-            <h4 class="card__title">BPharm</h4>
-            <p class="card__meta">Kabarak University</p>
-          </div>
+            <h3 class="glance-card__title">MBChB</h3>
+            <p class="glance-card__desc">University of Nairobi</p>
+          </article>
 
-          <div class="card glance-card">
-            <div class="glance-card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--brand-700);">
-                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          <article class="card glance-card">
+            <div class="glance-card__icon" aria-hidden="true">
+              <!-- Pharmacy / pill -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/>
+                <path d="M8.5 8.5 16 16"/>
               </svg>
             </div>
-            <h4 class="card__title">Clinical Passion</h4>
-            <p class="card__meta">Cardiology and cardiovascular health</p>
-          </div>
+            <h3 class="glance-card__title">BPharm</h3>
+            <p class="glance-card__desc">Kabarak University</p>
+          </article>
 
-          <div class="card glance-card">
-            <div class="glance-card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--brand-700);">
-                <circle cx="12" cy="8" r="7"></circle>
-                <path d="M8.21 13.89A7 7 0 1 0 15.79 13.89"></path>
+          <article class="card glance-card">
+            <div class="glance-card__icon" aria-hidden="true">
+              <!-- Heart -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
               </svg>
             </div>
-            <h4 class="card__title">2018 Silver Medal</h4>
-            <p class="card__meta">Kenya Spelling Bee Championship, 2nd nationally</p>
-          </div>
+            <h3 class="glance-card__title">Clinical passion</h3>
+            <p class="glance-card__desc">Cardiology and cardiovascular health</p>
+          </article>
+
+          <article class="card glance-card">
+            <div class="glance-card__icon" aria-hidden="true">
+              <!-- Medal -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+            </div>
+            <h3 class="glance-card__title">2018 Silver Medal</h3>
+            <p class="glance-card__desc">Kenya Spelling Bee Championship, 2nd nationally</p>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- Four Focus Areas -->
-    <section class="section section--tint">
+    <!-- ===================== 4. FOCUS AREAS ===================== -->
+    <section class="section section--tint" aria-labelledby="focus-heading">
       <div class="container">
-        <p class="focus-intro">His professional direction brings together four interconnected areas:</p>
-        <div class="focus-tiles">
-          <div class="focus-tile">
-            <div>
-              <div class="focus-tile-number">01</div>
-              <h4>Clinical Medicine</h4>
-            </div>
-          </div>
-          <div class="focus-tile">
-            <div>
-              <div class="focus-tile-number">02</div>
-              <h4>Pharmaceutical Science</h4>
-            </div>
-          </div>
-          <div class="focus-tile">
-            <div>
-              <div class="focus-tile-number">03</div>
-              <h4>Research and Drug Development</h4>
-            </div>
-          </div>
-          <div class="focus-tile">
-            <div>
-              <div class="focus-tile-number">04</div>
-              <h4>Health Innovation and Community Impact</h4>
-            </div>
-          </div>
+        <div class="section-heading">
+          <p class="section-number">PROFESSIONAL DIRECTION</p>
+          <h2 id="focus-heading">Four Focus Areas</h2>
+          <p>His professional direction brings together four interconnected areas:</p>
+        </div>
+
+        <div class="focus-grid">
+
+          <article class="focus-tile">
+            <span class="focus-tile__num" aria-hidden="true">01</span>
+            <h3 class="focus-tile__title">Clinical medicine</h3>
+          </article>
+
+          <article class="focus-tile">
+            <span class="focus-tile__num" aria-hidden="true">02</span>
+            <h3 class="focus-tile__title">Pharmaceutical science</h3>
+          </article>
+
+          <article class="focus-tile">
+            <span class="focus-tile__num" aria-hidden="true">03</span>
+            <h3 class="focus-tile__title">Research and drug development</h3>
+          </article>
+
+          <article class="focus-tile">
+            <span class="focus-tile__num" aria-hidden="true">04</span>
+            <h3 class="focus-tile__title">Health innovation and community impact</h3>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- Leadership Preview -->
-    <section class="section">
+    <!-- ===================== 5. LEADERSHIP PREVIEW ===================== -->
+    <section class="section" aria-labelledby="leadership-heading">
       <div class="container">
-        <h2 style="text-align: center; margin-bottom: 3rem;">Leadership & Service</h2>
+        <div class="section-heading">
+          <p class="section-number">LEADERSHIP</p>
+          <h2 id="leadership-heading">Leadership Roles</h2>
+        </div>
+
         <div class="grid grid--3">
-          <div class="card leadership-card">
-            <h4>Chair & Founder</h4>
+
+          <article class="card leadership-card">
+            <div class="leadership-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Chair &amp; Founder</h3>
             <p class="card__meta">Young Health Innovators Kenya</p>
-          </div>
-          <div class="card leadership-card">
-            <h4>Secretary General</h4>
-            <p class="card__meta">Medical Students' Association of the University of Nairobi</p>
-          </div>
-          <div class="card leadership-card">
-            <h4>Secretary General</h4>
+          </article>
+
+          <article class="card leadership-card">
+            <div class="leadership-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Secretary General</h3>
+            <p class="card__meta">Medical Students&#x2019; Association of the University of Nairobi</p>
+          </article>
+
+          <article class="card leadership-card">
+            <div class="leadership-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Secretary General</h3>
             <p class="card__meta">Kabarak Maa Students Association</p>
-          </div>
+          </article>
+
         </div>
-        <div class="leadership-link">
-          <a href="leadership.html" style="font-weight: 600; color: var(--brand-700);">See all leadership →</a>
+
+        <div class="section-cta">
+          <a href="leadership.html" class="text-link">See all leadership &rarr;</a>
         </div>
       </div>
     </section>
 
-    <!-- Books Preview -->
-    <section class="section section--tint">
+    <!-- ===================== 6. BOOKS PREVIEW ===================== -->
+    <section class="section section--soft" aria-labelledby="books-heading">
       <div class="container">
-        <h2 style="text-align: center; margin-bottom: 3rem;">Writing & Publishing</h2>
-        <div class="books-grid">
-          <div class="book-cover">
-            <div class="book-title">Capsules & Chronicles: My Life in Pharmacy</div>
-            <a href="about.html#writing">Read more →</a>
+        <div class="section-heading">
+          <p class="section-number">WRITING &amp; AUTHORSHIP</p>
+          <h2 id="books-heading">Books</h2>
+        </div>
+
+        <div class="books-preview">
+
+          <div class="book-preview-item">
+            <div class="book-preview-cover" role="img"
+                 aria-label="Book: Capsules and Chronicles: My Life in Pharmacy">
+              <span class="book-preview-mark" aria-hidden="true">LS</span>
+              <p class="book-preview-category" aria-hidden="true">A PERSONAL JOURNEY</p>
+              <p class="book-preview-title">CAPSULES &amp; CHRONICLES</p>
+              <p class="book-preview-subtitle">MY LIFE IN PHARMACY</p>
+            </div>
+            <a href="about.html#writing" class="text-link book-preview-link">Read more &rarr;</a>
           </div>
-          <div class="book-cover">
-            <div class="book-title">Anatomy of Dreams: My Life in Medicine and Surgery</div>
-            <a href="about.html#writing">Read more →</a>
+
+          <div class="book-preview-item">
+            <div class="book-preview-cover" role="img"
+                 aria-label="Book: Anatomy of Dreams: My Life in Medicine and Surgery">
+              <span class="book-preview-mark" aria-hidden="true">LS</span>
+              <p class="book-preview-category" aria-hidden="true">A PERSONAL JOURNEY</p>
+              <p class="book-preview-title">ANATOMY OF DREAMS</p>
+              <p class="book-preview-subtitle">MY LIFE IN MEDICINE AND SURGERY</p>
+            </div>
+            <a href="about.html#writing" class="text-link book-preview-link">Read more &rarr;</a>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="section section--dark">
-      <div class="container">
-        <div class="cta-band">
-          <h2>Ready to collaborate or learn more?</h2>
-          <p>Get in touch and let's explore opportunities together.</p>
-          <a href="mailto:lemayianshadrach@gmail.com" class="btn btn--light">Get in touch</a>
-        </div>
+    <!-- ===================== 7. CLOSING CTA BAND ===================== -->
+    <section class="section section--dark cta-band" aria-labelledby="cta-heading">
+      <div class="container cta-band__inner">
+        <h2 id="cta-heading" class="cta-band__heading">Ready to collaborate or learn more about the journey?</h2>
+        <a href="contact.html" class="btn btn--light btn--with-icon">
+          <!-- Envelope icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+          Get in touch
+        </a>
       </div>
     </section>
+
   </main>
 
   <div id="site-footer"></div>
 
-  <script src="../assets/js/main.js"></script>
-  <script src="../assets/js/slideshow.js"></script>
 </body>
 </html>

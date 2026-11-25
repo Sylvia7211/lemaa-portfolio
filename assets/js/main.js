@@ -1,88 +1,90 @@
-// Load header component
-async function loadHeader() {
-  const headerContainer = document.getElementById('site-header');
-  try {
-    const response = await fetch('../components/header.html');
-    if (!response.ok) throw new Error('Failed to load header');
-    const html = await response.text();
-    headerContainer.innerHTML = html;
-    setupHeader();
-  } catch (error) {
-    headerContainer.innerHTML = '<p style="color: var(--brand-700); padding: 1rem;">Error loading header</p>';
-    console.error('Header load error:', error);
-  }
-}
+(function () {
+  'use strict';
 
-// Load footer component
-async function loadFooter() {
-  const footerContainer = document.getElementById('site-footer');
-  try {
-    const response = await fetch('../components/footer.html');
-    if (!response.ok) throw new Error('Failed to load footer');
-    const html = await response.text();
-    footerContainer.innerHTML = html;
-    setupFooter();
-  } catch (error) {
-    footerContainer.innerHTML = '<p style="color: var(--brand-700); padding: 1rem;">Error loading footer</p>';
-    console.error('Footer load error:', error);
-  }
-}
+  const HEADER_URL = '../components/header.html';
+  const FOOTER_URL = '../components/footer.html';
 
-// Setup header interactions
-function setupHeader() {
-  const hamburger = document.querySelector('.hamburger');
-  const mobileNav = document.getElementById('mobile-nav');
-  const page = document.body.dataset.page;
-
-  // Set active nav link
-  const navLinks = document.querySelectorAll('nav a, #mobile-nav a');
-  navLinks.forEach(link => {
-    const href = link.getAttribute('href');
-    const currentPage = page + '.html';
-    
-    if (href === currentPage || (page === 'home' && href === 'index.html')) {
-      link.setAttribute('aria-current', 'page');
-      link.classList.add('is-active');
-    }
-  });
-
-  // Hamburger menu toggle
-  if (hamburger) {
-    hamburger.addEventListener('click', () => {
-      const isExpanded = hamburger.getAttribute('aria-expanded') === 'true';
-      hamburger.setAttribute('aria-expanded', !isExpanded);
-      mobileNav.classList.toggle('open');
-    });
-
-    // Close menu on link click
-    const mobileLinks = mobileNav.querySelectorAll('a');
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        hamburger.setAttribute('aria-expanded', 'false');
-        mobileNav.classList.remove('open');
+  function loadComponent(url, placeholderId, onLoad) {
+    fetch(url)
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.text();
+      })
+      .then(html => {
+        const el = document.getElementById(placeholderId);
+        if (el) {
+          el.innerHTML = html;
+          if (typeof onLoad === 'function') onLoad(el);
+        }
+      })
+      .catch(err => {
+        const el = document.getElementById(placeholderId);
+        if (el) {
+          el.innerHTML = `<p class="load-error" role="alert">Failed to load component: ${err.message}</p>`;
+        }
       });
+  }
+
+  function initHeader(headerEl) {
+    // Active link
+    const page = document.body.dataset.page;
+    if (page) {
+      headerEl.querySelectorAll('[data-page-link]').forEach(link => {
+        if (link.dataset.pageLink === page) {
+          link.classList.add('is-active');
+          link.setAttribute('aria-current', 'page');
+        }
+      });
+    }
+
+    // Hamburger
+    const btn = headerEl.querySelector('.hamburger');
+    const panel = headerEl.querySelector('.nav-panel');
+    if (!btn || !panel) return;
+
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.classList.toggle('is-open', !expanded);
     });
 
-    // Close menu on Escape
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
-        hamburger.setAttribute('aria-expanded', 'false');
-        mobileNav.classList.remove('open');
+    // Close on Escape
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+        btn.setAttribute('aria-expanded', 'false');
+        panel.classList.remove('is-open');
+        btn.focus();
       }
     });
-  }
-}
 
-// Setup footer interactions
-function setupFooter() {
-  const yearSpan = document.getElementById('year');
-  if (yearSpan) {
-    yearSpan.textContent = new Date().getFullYear();
+    // Close on link click
+    panel.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        btn.setAttribute('aria-expanded', 'false');
+        panel.classList.remove('is-open');
+      });
+    });
   }
-}
 
-// Initialize on page load
-document.addEventListener('DOMContentLoaded', () => {
-  loadHeader();
-  loadFooter();
-});
+  function initFooter() {
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  }
+
+  loadComponent(HEADER_URL, 'site-header', initHeader);
+  loadComponent(FOOTER_URL, 'site-footer', initFooter);
+
+  // Show contact form success banner when redirected back with ?sent=true
+  (function checkContactSuccess() {
+    if (new URLSearchParams(window.location.search).get('sent') === 'true') {
+      var banner = document.getElementById('form-success-banner');
+      if (banner) {
+        banner.classList.add('is-visible');
+        // Scroll into view
+        banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        // Clean the URL without reloading the page
+        history.replaceState(null, '', window.location.pathname);
+      }
+    }
+  }());
+}());
