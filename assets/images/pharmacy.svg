@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" role="img" aria-labelledby="title desc">
+  <title id="title">Pharmacy and pharmaceutical science</title>
+  <desc id="desc">A pharmacist and laboratory equipment surrounded by medicine bottles</desc>
+  <rect width="500" height="400" fill="#edfaff"/>
+  <rect x="0" y="310" width="500" height="90" fill="#c7edf5"/>
+  <rect x="50" y="58" width="400" height="252" rx="18" fill="#fff" stroke="#9ad8e7" stroke-width="5"/>
+  <rect x="78" y="92" width="125" height="168" rx="10" fill="#f4fbfd" stroke="#b2dfe8" stroke-width="4"/>
+  <rect x="98" y="118" width="85" height="118" rx="6" fill="#d8f3f8"/>
+  <circle cx="140" cy="176" r="30" fill="#fff" stroke="#0ea5e9" stroke-width="6"/>
+  <path d="M140 158v36M122 176h36" stroke="#0ea5e9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M310 92h70v168h-70z" fill="#dff5fa" stroke="#8ecddd" stroke-width="4"/>
+  <rect x="326" y="112" width="38" height="128" rx="19" fill="#87cfe2"/>
+  <circle cx="345" cy="142" r="12" fill="#fff"/>
+  <rect x="82" y="278" width="336" height="32" rx="16" fill="#b6e3ec"/>
+  <g fill="#fff" stroke="#89bdd0" stroke-width="4">
+    <rect x="58" y="238" width="52" height="72" rx="8"/>
+    <rect x="390" y="238" width="52" height="72" rx="8"/>
+  </g>
+  <g fill="#0ea5e9">
+    <rect x="70" y="250" width="28" height="18" rx="9"/>
+    <rect x="402" y="250" width="28" height="18" rx="9"/>
+  </g>
+  <circle cx="250" cy="250" r="48" fill="#ccecf4" stroke="#74bcd0" stroke-width="5"/>
+  <path d="M250 202c-27 0-48 22-48 48v78h96v-78c0-26-21-48-48-48z" fill="#fff" stroke="#74bcd0" stroke-width="5"/>
+  <circle cx="250" cy="181" r="34" fill="#b88969"/>
+  <path d="M216 178c2-34 16-51 34-51 20 0 34 18 34 51-16-5-28-15-34-29-7 14-18 24-34 29z" fill="#075985"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="title desc">
+  <title id="title">NDMA recognition and drought management</title>
+  <desc id="desc">A Kenyan drought-planning landscape with a recognition seal and strategic planning documents</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dff3fb"/>
+      <stop offset=".72" stop-color="#f6ecd2"/>
+      <stop offset="1" stop-color="#d9a85f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#sky)"/>
+  <circle cx="650" cy="90" r="48" fill="#f9c74f" opacity=".95"/>
+  <path d="M0 250c110-60 210-35 300 10 105-65 210-62 310-12 72-30 132-22 190 5v147H0z" fill="#d08b45"/>
+  <path d="M0 300c110-44 228-30 330 18 118-52 270-46 470 12v70H0z" fill="#8d8a5b"/>
+  <path d="M0 338c160-36 298-18 404 22 100-28 230-24 396 8v32H0z" fill="#64733c"/>
+  <path d="M90 278c26-38 40-76 42-114M132 164l-20 44M132 164l24 32M132 164l-2-40" fill="none" stroke="#344c28" stroke-width="9" stroke-linecap="round"/>
+  <path d="M694 286c22-34 30-68 28-102M722 184l-19 38M722 184l23 30M722 184l-3-34" fill="none" stroke="#344c28" stroke-width="8" stroke-linecap="round"/>
+
+  <g transform="translate(520 92)">
+    <circle cx="65" cy="65" r="62" fill="#fff" opacity=".96"/>
+    <circle cx="65" cy="65" r="52" fill="#075985"/>
+    <circle cx="65" cy="65" r="40" fill="#fff"/>
+    <path d="M65 35l8 18 20 2-15 13 5 20-18-10-18 10 5-20-15-13 20-2z" fill="#f2b84b"/>
+    <path d="M65 121v72" stroke="#075985" stroke-width="16"/>
+  </g>
+
+  <g transform="translate(92 218)">
+    <rect x="0" y="0" width="260" height="116" rx="12" fill="#fff" stroke="#9ab4bd" stroke-width="5"/>
+    <rect x="22" y="24" width="96" height="12" rx="6" fill="#75b8cd"/>
+    <rect x="22" y="48" width="216" height="8" rx="4" fill="#bdd0d5"/>
+    <rect x="22" y="68" width="174" height="8" rx="4" fill="#bdd0d5"/>
+    <path d="M168 94l18-26 20 12 20-34 28 48z" fill="#38a7b8"/>
+  </g>
+  <g fill="#0ea5e9" opacity=".8">
+    <circle cx="330" cy="138" r="7"/><circle cx="356" cy="118" r="7"/><circle cx="382" cy="146" r="7"/>
+  </g>
+  <path d="M330 138l26-20 26 28" fill="none" stroke="#0ea5e9" stroke-width="5" stroke-linecap="round"/>
+</svg>

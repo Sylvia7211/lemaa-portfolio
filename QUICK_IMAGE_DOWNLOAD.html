@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Image Downloader - Lemayian Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #082f49 0%, #0c4a6e 100%);
+            color: #334155;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
+        }
+        h1 {
+            color: #0369a1;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        .subtitle {
+            color: #64748b;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .image-card {
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .image-card:hover {
+            border-color: #0369a1;
+            box-shadow: 0 8px 24px rgba(3, 105, 161, 0.12);
+        }
+        .image-card h3 {
+            color: #0369a1;
+            margin: 1rem 0 0.5rem;
+            font-size: 1.25rem;
+        }
+        .image-card p {
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        .download-link {
+            display: inline-block;
+            background: #0369a1;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+            margin: 0.5rem;
+        }
+        .download-link:hover {
+            background: #075985;
+        }
+        .filename {
+            background: #f0f9ff;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85rem;
+            color: #0369a1;
+            margin: 1rem 0;
+            word-break: break-all;
+        }
+        .instructions {
+            background: #f0f9ff;
+            border-left: 4px solid #0369a1;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .instructions h2 {
+            color: #0369a1;
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+        .instructions ol {
+            margin-left: 1.5rem;
+            color: #334155;
+            line-height: 1.8;
+        }
+        .instructions li {
+            margin-bottom: 0.5rem;
+        }
+        .status {
+            background: #dcfce7;
+            border: 1px solid #86efac;
+            color: #166534;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            display: none;
+        }
+        .status.error {
+            background: #fee2e2;
+            border-color: #fca5a5;
+            color: #991b1b;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            color: #0c4a6e;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #0369a1;
+        }
+        .required-images {
+            background: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        .required-images h3 {
+            color: #b45309;
+            margin-bottom: 1rem;
+        }
+        .required-images ul {
+            margin-left: 1.5rem;
+            color: #5f4c0f;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ Lemayian Portfolio - Image Downloader</h1>
+        <p class="subtitle">Quick guide to download and install portfolio images</p>
+
+        <div class="instructions">
+            <h2>📋 Instructions</h2>
+            <ol>
+                <li>Click the download link below for each image</li>
+                <li>Save the file with the <strong>exact filename</strong> shown in the "Save as" field</li>
+                <li>Place all files in: <code style="background: white; padding: 0.25rem 0.5rem; border-radius: 4px;">c:\Xampp\htdocs\lemaa-porfolio\assets\images\</code></li>
+                <li>Refresh your portfolio website in the browser</li>
+            </ol>
+        </div>
+
+        <div class="required-images">
+            <h3>⚠️ Important Notes</h3>
+            <ul>
+                <li>Filenames must match exactly (case-sensitive on some servers)</li>
+                <li>All files should be JPG format</li>
+                <li>Try different download links if one fails</li>
+                <li>Some download links may require right-click → "Save as"</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title">🎠 Hero Slideshow Images (4 Required)</h2>
+        <p style="color: #64748b; margin-bottom: 1.5rem;">These images appear in the rotating slideshow on the home page. Choose images that represent healthcare, education, community service, and innovation.</p>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <h3>slide1.jpg</h3>
+                <p>Healthcare / Medical Education</p>
+                <div class="filename">slide1.jpg</div>
+                <a href="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500&h=500&fit=crop&download" class="download-link" download="slide1.jpg">Download Option 1</a>
+                <a href="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=500" class="download-link" download="slide1.jpg">Download Option 2</a>
+            </div>
+
+            <div class="image-card">
+                <h3>slide2.jpg</h3>
+                <p>Pharmaceutical / Lab Work</p>
+                <div class="filename">slide2.jpg</div>
+                <a href="https://images.unsplash.com/photo-1530026405186-a23a8461ab8c?w=500&h=500&fit=crop" class="download-link" download="slide2.jpg">Download Option 1</a>
+                <a href="https://images.pexels.com/photos/4195325/pexels-photo-4195325.jpeg?auto=compress&cs=tinysrgb&w=500" class="download-link" download="slide2.jpg">Download Option 2</a>
+            </div>
+
+            <div class="image-card">
+                <h3>slide3.jpg</h3>
+                <p>Community Service</p>
+                <div class="filename">slide3.jpg</div>
+                <a href="https://images.unsplash.com/photo-1559618666-38bff3a4ae8d?w=500&h=500&fit=crop" class="download-link" download="slide3.jpg">Download Option 1</a>
+                <a href="https://images.pexels.com/photos/3808060/pexels-photo-3808060.jpeg?auto=compress&cs=tinysrgb&w=500" class="download-link" download="slide3.jpg">Download Option 2</a>
+            </div>
+
+            <div class="image-card">
+                <h3>slide4.jpg</h3>
+                <p>Innovation / Research</p>
+                <div class="filename">slide4.jpg</div>
+                <a href="https://images.unsplash.com/photo-1631217314830-4ad9aded3f90?w=500&h=500&fit=crop" class="download-link" download="slide4.jpg">Download Option 1</a>
+                <a href="https://images.pexels.com/photos-5632400/pexels-photo-5632400.jpeg?auto=compress&cs=tinysrgb&w=500" class="download-link" download="slide4.jpg">Download Option 2</a>
+            </div>
+        </div>
+
+        <h2 class="section-title">🏫 University Images (1 Required)</h2>
+        <p style="color: #64748b; margin-bottom: 1.5rem;">Campus images for the Education page. One file already exists (uon.jpg - University of Nairobi).</p>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <h3>kabarak.jpg</h3>
+                <p>Kabarak University Campus</p>
+                <div class="filename">kabarak.jpg</div>
+                <p style="font-size: 0.85rem; color: #f97316; margin-top: 0.5rem;"><strong>Still Needed</strong></p>
+                <a href="https://images.unsplash.com/photo-1541537541040-0db8e7209c47?w=600&h=300&fit=crop" class="download-link" download="kabarak.jpg">Download Option 1</a>
+                <a href="https://images.pexels.com/photos-4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=600" class="download-link" download="kabarak.jpg">Download Option 2</a>
+            </div>
+        </div>
+
+        <div class="instructions" style="margin-top: 3rem; background: #dbeafe; border-left-color: #0284c7;">
+            <h2 style="color: #0c4a6e;">✅ After Downloading</h2>
+            <ol>
+                <li>All 5 images should be in: <code style="background: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-family: monospace;">c:\Xampp\htdocs\lemaa-porfolio\assets\images\</code></li>
+                <li>Refresh your browser (Ctrl+F5 or Cmd+Shift+R)</li>
+                <li>Visit the home page - slideshow will appear automatically</li>
+                <li>Visit the education page - university images will display</li>
+            </ol>
+        </div>
+
+        <div class="instructions" style="background: #e5e7eb; border-left-color: #6b7280;">
+            <h2 style="color: #374151;">💡 Image Source Attribution</h2>
+            <p>All recommended images are from:</p>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem; color: #4b5563;">
+                <li><strong>Unsplash</strong> - Free high-quality photos (https://unsplash.com)</li>
+                <li><strong>Pexels</strong> - Free stock photos (https://pexels.com)</li>
+                <li><strong>Pixabay</strong> - Free images (https://pixabay.com)</li>
+            </ul>
+            <p style="margin-top: 1rem; font-size: 0.9rem; color: #6b7280;">These images are free to use for personal and commercial purposes.</p>
+        </div>
+    </div>
+
+    <script>
+        // Add simple file size estimation
+        document.querySelectorAll('.download-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                console.log('Downloading: ' + this.getAttribute('download'));
+            });
+        });
+    </script>
+</body>
+</html>
